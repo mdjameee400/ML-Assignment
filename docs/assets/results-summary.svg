@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" role="img" aria-label="Animated target-met rates and regression model 5-Fold CV vs Test R-squared comparison">
+  <defs>
+    <filter id="rGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="340" rx="14" fill="#0B1220"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="338.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left panel: Target-Met Rates -->
+  <text x="36" y="44" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Target-Met Rate by Key Factor (%)</text>
+  <text x="36" y="64" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Observed rates from 800 sampled rows (relation ≠ causation)</text>
+
+  <!-- Bars Left (max width 320px = 100%) -->
+  <g transform="translate(36, 102)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12.5">
+    <text x="0" y="14" fill="#CBD5E1">Sewing incentive (yes)</text>
+    <rect x="175" y="2" width="320" height="16" rx="4" fill="#1E293B"/>
+    <rect x="175" y="2" width="294.6" height="16" rx="4" fill="#2DD4BF">
+      <animate attributeName="width" values="0;294.6;294.6" keyTimes="0;0.18;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="505" y="15" font-family="ui-monospace, monospace" font-weight="700" fill="#F8FAFC">92.1%</text>
+
+    <text x="0" y="48" fill="#CBD5E1">Sewing incentive (no)</text>
+    <rect x="175" y="36" width="320" height="16" rx="4" fill="#1E293B"/>
+    <rect x="175" y="36" width="109.5" height="16" rx="4" fill="#64748B">
+      <animate attributeName="width" values="0;109.5;109.5" keyTimes="0;0.18;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="505" y="49" font-family="ui-monospace, monospace" font-weight="700" fill="#CBD5E1">34.2%</text>
+
+    <text x="0" y="88" fill="#CBD5E1">Dept: sewing</text>
+    <rect x="175" y="76" width="320" height="16" rx="4" fill="#1E293B"/>
+    <rect x="175" y="76" width="264.4" height="16" rx="4" fill="#34D399">
+      <animate attributeName="width" values="0;264.4;264.4" keyTimes="0;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="505" y="89" font-family="ui-monospace, monospace" font-weight="700" fill="#F8FAFC">82.6%</text>
+
+    <text x="0" y="122" fill="#CBD5E1">Dept: finishing</text>
+    <rect x="175" y="110" width="320" height="16" rx="4" fill="#1E293B"/>
+    <rect x="175" y="110" width="197.4" height="16" rx="4" fill="#F59E0B">
+      <animate attributeName="width" values="0;197.4;197.4" keyTimes="0;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="505" y="123" font-family="ui-monospace, monospace" font-weight="700" fill="#F8FAFC">61.7%</text>
+
+    <text x="0" y="162" fill="#CBD5E1">Idle time: no (786 rows)</text>
+    <rect x="175" y="150" width="320" height="16" rx="4" fill="#1E293B"/>
+    <rect x="175" y="150" width="239.8" height="16" rx="4" fill="#38BDF8">
+      <animate attributeName="width" values="0;239.8;239.8" keyTimes="0;0.22;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="505" y="163" font-family="ui-monospace, monospace" font-weight="700" fill="#F8FAFC">74.9%</text>
+
+    <text x="0" y="196" fill="#CBD5E1">Idle time: yes (14 rows)</text>
+    <rect x="175" y="184" width="320" height="16" rx="4" fill="#1E293B"/>
+    <rect x="175" y="184" width="45.7" height="16" rx="4" fill="#FB7185">
+      <animate attributeName="width" values="0;45.7;45.7" keyTimes="0;0.22;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="505" y="197" font-family="ui-monospace, monospace" font-weight="700" fill="#FB7185">14.3%</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="600" y1="30" x2="600" y2="310" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Right panel: Model Comparison -->
+  <text x="632" y="44" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Model R²: 5-Fold CV vs. Test</text>
+  <text x="632" y="64" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">80/20 split &amp; 5-fold CV (seed 8912) · Gradient Boosting leads</text>
+
+  <!-- Legend -->
+  <g transform="translate(632, 82)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">
+    <rect x="0" y="0" width="12" height="12" rx="2" fill="#334155"/>
+    <text x="18" y="10">5-Fold CV R²</text>
+    <rect x="114" y="0" width="12" height="12" rx="2" fill="#2DD4BF"/>
+    <text x="132" y="10">Test R²</text>
+  </g>
+
+  <!-- Bars Right (max width 300px = 1.00) -->
+  <g transform="translate(632, 118)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12.5">
+    <!-- Gradient Boosting (highlighted winner) -->
+    <text x="0" y="14" font-weight="700" fill="#F8FAFC">Gradient Boosting</text>
+    <rect x="135" y="0" width="137.9" height="13" rx="3" fill="#334155">
+      <animate attributeName="width" values="0;137.9;137.9" keyTimes="0;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="281" y="11" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">0.4598</text>
+
+    <rect x="135" y="17" width="147.2" height="13" rx="3" fill="#2DD4BF" filter="url(#rGlow)">
+      <animate attributeName="width" values="0;147.2;147.2" keyTimes="0;0.24;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="290" y="28" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF">0.4905 ★</text>
+
+    <!-- Random Forest -->
+    <text x="0" y="68" fill="#CBD5E1">Random Forest</text>
+    <rect x="135" y="54" width="137.3" height="13" rx="3" fill="#334155">
+      <animate attributeName="width" values="0;137.3;137.3" keyTimes="0;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="280" y="65" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">0.4577</text>
+
+    <rect x="135" y="71" width="131.5" height="13" rx="3" fill="#38BDF8">
+      <animate attributeName="width" values="0;131.5;131.5" keyTimes="0;0.24;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="275" y="82" font-family="ui-monospace, monospace" font-size="11.5" fill="#38BDF8">0.4384</text>
+
+    <!-- Linear Regression -->
+    <text x="0" y="122" fill="#CBD5E1">Linear Regression</text>
+    <rect x="135" y="108" width="73.0" height="13" rx="3" fill="#334155">
+      <animate attributeName="width" values="0;73.0;73.0" keyTimes="0;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="216" y="119" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">0.2432</text>
+
+    <rect x="135" y="125" width="94.7" height="13" rx="3" fill="#F59E0B">
+      <animate attributeName="width" values="0;94.7;94.7" keyTimes="0;0.24;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="238" y="136" font-family="ui-monospace, monospace" font-size="11.5" fill="#F59E0B">0.3158</text>
+
+    <!-- Decision Tree -->
+    <text x="0" y="176" fill="#CBD5E1">Decision Tree</text>
+    <rect x="135" y="162" width="9.9" height="13" rx="3" fill="#334155">
+      <animate attributeName="width" values="0;9.9;9.9" keyTimes="0;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="153" y="173" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">0.0331</text>
+
+    <rect x="135" y="179" width="4" height="13" rx="2" fill="#FB7185"/>
+    <text x="147" y="190" font-family="ui-monospace, monospace" font-size="11.5" fill="#FB7185">-0.2052 (overfit)</text>
+  </g>
+</svg>

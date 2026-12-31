@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 218" width="1120" height="218" role="img" aria-label="Animated five-stage analytics workflow diagram">
+  <defs>
+    <filter id="pGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="25%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="75%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <style>
+      .flow-line {
+        stroke-dasharray: 5 5;
+        animation: dashMove 1.4s linear infinite;
+      }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 20; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1120" height="218" rx="14" fill="#0B1220"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="216.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Subtle header bar inside diagram -->
+  <text x="26" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.1em" fill="#64748B">LIVE DATA FLOW · UCI 597 → INSIGHTS</text>
+  <circle cx="1086" cy="22" r="3.5" fill="#2DD4BF" filter="url(#pGlow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Flowing dashed connectors -->
+  <line x1="212" y1="104" x2="240" y2="104" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="2" class="flow-line" marker-end="url(#arrow)"/>
+  <line x1="432" y1="104" x2="460" y2="104" stroke="#818CF8" stroke-opacity="0.7" stroke-width="2" class="flow-line" marker-end="url(#arrow)"/>
+  <line x1="656" y1="104" x2="684" y2="104" stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="2" class="flow-line" marker-end="url(#arrow)"/>
+  <line x1="876" y1="104" x2="904" y2="104" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="2" class="flow-line" marker-end="url(#arrow)"/>
+
+  <!-- Stage 1: PREPARE -->
+  <g transform="translate(24, 42)">
+    <rect width="188" height="126" rx="10" fill="#131F33" stroke="#334155"/>
+    <rect width="188" height="4" rx="2" fill="#38BDF8"/>
+    <rect width="188" height="126" rx="10" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="168" cy="24" r="3" fill="#38BDF8" opacity="0.3">
+      <animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="700" fill="#38BDF8">01 · PREPARE</text>
+    <text x="16" y="56" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Clean &amp; Inspect</text>
+    <text x="16" y="80" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Fix "sweing" typo</text>
+    <text x="16" y="99" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">334 missing WIP flagged</text>
+    <text x="16" y="118" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Outliers &amp; &gt;1.0 checked</text>
+  </g>
+
+  <!-- Stage 2: DESCRIPTIVE -->
+  <g transform="translate(244, 42)">
+    <rect width="188" height="126" rx="10" fill="#131F33" stroke="#334155"/>
+    <rect width="188" height="4" rx="2" fill="#818CF8"/>
+    <rect width="188" height="126" rx="10" fill="none" stroke="#818CF8" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="168" cy="24" r="3" fill="#818CF8" opacity="0.3">
+      <animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="700" fill="#818CF8">02 · DESCRIPTIVE</text>
+    <text x="16" y="56" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Look at the Data</text>
+    <text x="16" y="80" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Stats &amp; weekly trends</text>
+    <text x="16" y="99" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Dept, quarter &amp; team</text>
+    <text x="16" y="118" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Mean 0.759 vs 0.721</text>
+  </g>
+
+  <!-- Stage 3: DIAGNOSTIC -->
+  <g transform="translate(464, 42)">
+    <rect width="192" height="126" rx="10" fill="#131F33" stroke="#334155"/>
+    <rect width="192" height="4" rx="2" fill="#2DD4BF"/>
+    <rect width="192" height="126" rx="10" fill="none" stroke="#2DD4BF" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="3.0s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="172" cy="24" r="3" fill="#2DD4BF" opacity="0.3">
+      <animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="3.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="700" fill="#2DD4BF">03 · DIAGNOSTIC</text>
+    <text x="16" y="56" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Test Why</text>
+    <text x="16" y="80" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Pearson &amp; Spearman</text>
+    <text x="16" y="99" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Chi² · Welch t · ANOVA</text>
+    <text x="16" y="118" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Mann-Whitney · Kruskal</text>
+  </g>
+
+  <!-- Stage 4: PREDICTIVE -->
+  <g transform="translate(688, 42)">
+    <rect width="188" height="126" rx="10" fill="#131F33" stroke="#334155"/>
+    <rect width="188" height="4" rx="2" fill="#F59E0B"/>
+    <rect width="188" height="126" rx="10" fill="none" stroke="#F59E0B" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="168" cy="24" r="3" fill="#F59E0B" opacity="0.3">
+      <animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="700" fill="#F59E0B">04 · PREDICTIVE</text>
+    <text x="16" y="56" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Predict Output</text>
+    <text x="16" y="80" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">80/20, CV &amp; Time split</text>
+    <text x="16" y="99" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">LR · DT · RF · Grad Boost</text>
+    <text x="16" y="118" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">GB Test R² 0.4905</text>
+  </g>
+
+  <!-- Stage 5: PRESCRIPTIVE -->
+  <g transform="translate(908, 42)">
+    <rect width="188" height="126" rx="10" fill="#131F33" stroke="#334155"/>
+    <rect width="188" height="4" rx="2" fill="#34D399"/>
+    <rect width="188" height="126" rx="10" fill="none" stroke="#34D399" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="6.0s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="168" cy="24" r="3" fill="#34D399" opacity="0.3">
+      <animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.08;0.22;1" dur="7.5s" begin="6.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="29" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="700" fill="#34D399">05 · PRESCRIPTIVE</text>
+    <text x="16" y="56" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Take Action</text>
+    <text x="16" y="80" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Cut idle &amp; plan changes</text>
+    <text x="16" y="99" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Stabilize finishing staff</text>
+    <text x="16" y="118" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#94A3B8">Audit &amp; pilot incentives</text>
+  </g>
+
+  <!-- Animated signal rail along the bottom -->
+  <line x1="24" y1="192" x2="1096" y2="192" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+  <rect x="24" y="190.5" width="0" height="3" rx="1.5" fill="url(#sweep)">
+    <animate attributeName="width" values="0;1072;1072;0" keyTimes="0;0.88;0.96;1" dur="7.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="24" cy="192" r="4.5" fill="#F8FAFC" filter="url(#pGlow)">
+    <animate attributeName="cx" values="24;1096;1096;24" keyTimes="0;0.88;0.96;1" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#38BDF8;#818CF8;#2DD4BF;#F59E0B;#34D399;#34D399;#38BDF8" keyTimes="0;0.2;0.42;0.64;0.86;0.96;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

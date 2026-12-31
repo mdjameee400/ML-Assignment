@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-label="Garment Productivity Analytics — CSE 463, Group G6, UCI Dataset ID 597">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09101D"/>
+      <stop offset="55%" stop-color="#0F1B2E"/>
+      <stop offset="100%" stop-color="#0B252A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF">
+        <animate attributeName="stop-color" values="#2DD4BF;#38BDF8;#F59E0B;#2DD4BF" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#F59E0B;#2DD4BF;#38BDF8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F59E0B">
+        <animate attributeName="stop-color" values="#F59E0B;#2DD4BF;#38BDF8;#F59E0B" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <path id="trendPath" d="M 560 256 C 620 232, 668 182, 725 198 C 782 214, 825 138, 882 152 C 940 166, 995 104, 1086 88"/>
+  </defs>
+
+  <rect width="1120" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1120" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Drifting ambient glow -->
+  <circle cx="880" cy="140" r="210" fill="url(#orb)">
+    <animate attributeName="cx" values="820;940;820" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="120;175;120" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated top gradient rail -->
+  <rect x="0" y="0" width="1120" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Productivity curve + glowing traveling beacon -->
+  <path d="M 560 256 C 620 232, 668 182, 725 198 C 782 214, 825 138, 882 152 C 940 166, 995 104, 1086 88 L 1086 286 L 560 286 Z" fill="url(#area)"/>
+  <use href="#trendPath" fill="none" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="2.5"/>
+  <circle r="4.5" fill="#5EEAD4" filter="url(#glow)">
+    <animateMotion dur="6.5s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#trendPath"/>
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#F59E0B" filter="url(#glow)" opacity="0.85">
+    <animateMotion dur="6.5s" begin="-3.25s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#trendPath"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Eyebrow tag with live pulsing dot -->
+  <rect x="52" y="46" width="256" height="28" rx="14" fill="#14B8A6" fill-opacity="0.13" stroke="#2DD4BF" stroke-opacity="0.4"/>
+  <circle cx="72" cy="60" r="4" fill="#2DD4BF" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="3.5;4.5;3.5" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="188" y="65" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.08em" fill="#5EEAD4">CSE 463 · GROUP G6 · UCI ID 597</text>
+
+  <!-- Main Title -->
+  <text x="52" y="132" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="-0.02em" fill="#F8FAFC">Garment Productivity</text>
+  <text x="52" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="-0.02em" fill="#2DD4BF">Analytics</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="218" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#CBD5E1">Descriptive, diagnostic, predictive, and prescriptive analysis</text>
+  <text x="52" y="244" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#94A3B8">of 800 sampled production records (random_state = 8912).</text>
+
+  <!-- KPI Cards with sequential soft focus ring -->
+  <g transform="translate(650, 56)">
+    <rect width="200" height="84" rx="12" fill="#0F172A" fill-opacity="0.86" stroke="#334155"/>
+    <rect width="200" height="84" rx="12" fill="none" stroke="#38BDF8" stroke-width="1.8" opacity="0">
+      <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.1;0.28;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="20" y="29" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#94A3B8">SAMPLE SIZE</text>
+    <text x="20" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#F8FAFC">800</text>
+    <text x="86" y="61" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13" fill="#64748B">/ 1,197 rows</text>
+  </g>
+
+  <g transform="translate(868, 56)">
+    <rect width="200" height="84" rx="12" fill="#0F172A" fill-opacity="0.86" stroke="#334155"/>
+    <rect width="200" height="84" rx="12" fill="none" stroke="#2DD4BF" stroke-width="1.8" opacity="0">
+      <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.1;0.28;1" dur="8s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="20" y="29" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#94A3B8">BEST TEST R²</text>
+    <text x="18" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#2DD4BF">0.4905</text>
+    <text x="114" y="61" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#64748B">Grad. Boost</text>
+  </g>
+
+  <g transform="translate(650, 158)">
+    <rect width="200" height="84" rx="12" fill="#0F172A" fill-opacity="0.86" stroke="#334155"/>
+    <rect width="200" height="84" rx="12" fill="none" stroke="#34D399" stroke-width="1.8" opacity="0">
+      <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.1;0.28;1" dur="8s" begin="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="20" y="29" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#94A3B8">SEWING TARGET HIT</text>
+    <text x="20" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#34D399">82.6%</text>
+    <text x="122" y="61" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13" fill="#64748B">466 rows</text>
+  </g>
+
+  <g transform="translate(868, 158)">
+    <rect width="200" height="84" rx="12" fill="#0F172A" fill-opacity="0.86" stroke="#334155"/>
+    <rect width="200" height="84" rx="12" fill="none" stroke="#F59E0B" stroke-width="1.8" opacity="0">
+      <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.1;0.28;1" dur="8s" begin="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="20" y="29" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#94A3B8">FINISHING TARGET HIT</text>
+    <text x="20" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#F59E0B">61.7%</text>
+    <text x="122" y="61" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13" fill="#64748B">334 rows</text>
+  </g>
+</svg>
