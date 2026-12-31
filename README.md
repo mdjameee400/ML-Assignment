@@ -26,7 +26,7 @@ Instead of just fitting a model, the notebook walks through data quality issues,
 | **Course / Group / ID** | CSE 463 · Group `G6` · Student ID `233028912` |
 | **Dataset** | [UCI ML Repository — ID 597](https://archive.ics.uci.edu/dataset/597) (`1,197` rows, `15` columns; `2015-01-01` to `2015-03-11`) |
 | **Sample** | `800` rows, `random_state=8912` |
-| **Notebook** | [`233028912_G6_GarmentProductivity.ipynb`](./233028912_G6_GarmentProductivity.ipynb) |
+| **Notebook** | [`233028912_G6_GarmentOfProductivity.ipynb`](./233028912_G6_GarmentOfProductivity.ipynb) |
 | **Statistical tests** | Pearson & Spearman correlation · Chi-square · Welch's t-test · Mann-Whitney U · One-Way ANOVA · Kruskal-Wallis (`α = 0.05`) |
 | **Models compared** | Linear Regression · Decision Tree · Random Forest (`n_estimators=200`) · Gradient Boosting |
 | **Best test result** | Gradient Boosting — Test `R² = 0.4905`, `RMSE = 0.1239`, `MAE = 0.0797` (5-fold CV `R² = 0.4598 ± 0.0828`) |
@@ -147,7 +147,7 @@ Target: `actual_productivity` on an **80/20 train-test split** (`640` train / `1
 
 ```text
 .
-├── 233028912_G6_GarmentProductivity.ipynb                    # Main notebook (Colab-ready, executed 1–30)
+├── 233028912_G6_GarmentOfProductivity.ipynb                  # Main notebook (Colab-ready, executed 1–30)
 ├── productivity+prediction+of+garment+employees/
 │   └── garments_worker_productivity.csv                      # Local CSV copy of UCI Dataset ID 597
 ├── docs/assets/
@@ -160,7 +160,7 @@ Target: `actual_productivity` on an **80/20 train-test split** (`640` train / `1
 
 ## How to run
 
-Open [`233028912_G6_GarmentProductivity.ipynb`](./233028912_G6_GarmentProductivity.ipynb) in **Google Colab** or **Jupyter Notebook** and select **Runtime → Run all**. The first code cells install `ucimlrepo` and pull UCI ID 597 directly:
+Open [`233028912_G6_GarmentOfProductivity.ipynb`](./233028912_G6_GarmentOfProductivity.ipynb) in **Google Colab** or **Jupyter Notebook** and select **Runtime → Run all**. The first code cells install `ucimlrepo` and pull UCI ID 597 directly:
 
 ```python
 !pip install -q ucimlrepo
